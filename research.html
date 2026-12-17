@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Research - Md Mohsin Ali</title>
+      <link rel="stylesheet" type="text/css" href="myStyle.css">
+      <script type="text/javascript" src="myScript.js"></script>
+      <script src="jquery.js"></script> 
+      <script> 
+      $(function(){
+        $("#includeHeader").load("onlyHeader.html #commonHeader"); 
+      });
+      </script> 
+   </head>
+   <body>
+      <div class="container">
+         <div class="header">
+            <div id="includeHeader"></div>
+         </div>
+         <div class="content">
+            <h2>Research</h2>
+            <h3>PhD (MAR 2012 - JAN 2016)</h3>
+            <hr>
+            <table>
+               <tr>
+                  <td class="left-column">Thesis Title</td>		
+                  <td>
+<a class="content" href="https://openresearch-repository.anu.edu.au/bitstream/1885/109292/1/Ali%20Thesis%202016.pdf">
+High Performance Fault-Tolerant Solution of PDEs using the Sparse Grid
+Combination Technique</a>
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Abstract</td>		
+                  <td>
+<p>The data volume of Partial Differential Equation (PDE) based
+ultra-large-scale scientific simulations is increasing at a
+higher rate than that of the system's processing power. To
+process the increased amount of simulation data within a
+reasonable amount of time, the evolution of computation is
+expected to reach the exascale level. One of several key
+challenges to overcome in these exascale systems is to handle the
+high rate of component failure arising due to having millions of
+cores working together with high power consumption and clock
+frequencies. Studies show that even the highly tuned widely used
+checkpointing technique is unable to handle the failures
+efficiently in exascale systems. The Sparse Grid Combination
+Technique (SGCT) is proved to be a cost-effective method for
+computing high-dimensional PDE based simulations with only small
+loss of accuracy, which can be easily modified to provide an
+Algorithm-Based Fault Tolerance (ABFT) for these applications.
+Additionally, the recently introduced User Level Failure
+Mitigation (ULFM) MPI library provides the ability to detect and
+identify application process failures, and reconstruct the failed
+processes. However, there is a gap of the research how these
+could be integrated together to develop fault-tolerant
+applications, and the range of issues that may arise in the
+process are yet to be revealed.</p>
+ 
+<p>My thesis is that with suitable infrastructural support an
+integration of ULFM MPI and a modified form of the SGCT can be
+used to create high performance robust PDE based applications.</p>
+ 
+<p>The key contributions of my thesis are: (1) An evaluation of the
+effectiveness of applying the modified version of the SGCT on
+three existing and complex applications (including a general
+advection solver) to make them highly fault-tolerant. (2) An
+evaluation of the capabilities of ULFM MPI to recover from a
+single or multiple real process/node failures for a range of
+complex applications computed with the modified form of the SGCT.
+(3) A detailed experimental evaluation of the fault-tolerant work
+including the time and space requirements, and parallelization on
+the non-SGCT dimensions. (4) An analysis of the result errors
+with respect to the number of failures. (5) An analysis of the
+ABFT and recovery overheads. (6) An in-depth comparison of the
+fault-tolerant SGCT based ABFT with traditional checkpointing on
+a non-fault-tolerant SGCT based application. (7) A detailed
+evaluation of the infrastructural support in terms of load
+balancing, pure- and hybrid-MPI, process layouts, processor
+affinity, and so on.</p>
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Slides</td>		
+                  <td>
+<a class="content" href="downloads/slides-phd-thesis-ali-2016.pdf">PDF</a>
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Supervisor</td>		
+                  <td>
+<a class="content" href="http://cs.anu.edu.au/~Peter.Strazdins/">Dr Peter Strazdins</a>
+                  <p class="right-column"> The Australian National 
+University (ANU), Australia.
+                  </p>
+                  </td>
+               </tr>
+            </table>
+            <h3>MSc (SEP 2010 - DEC 2011)</h3>
+            <hr>
+            <table>
+               <tr>
+                  <td class="left-column">Thesis Title</td>		
+                  <td>
+<a class="content" href="http://www.csd.uwo.ca/~moreno/Publications/Mohsin.Ali-MasterThesis-2011.pdf">On the Factor Refinement Principle and its Implementation on Multicore Architectures</a>
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Abstract</td>		
+                  <td>
+<p>The factor refinement principle turns a partial factorization of integers 
+(or polynomials) into a more complete factorization represented by basis 
+elements and exponents, with basis elements that are pairwise coprime.</p>
+
+<p>There are lots of applications of this refinement technique such 
+as simplifying systems of polynomial inequations and, more generally, 
+speeding up certain algebraic algorithms by eliminating redundant 
+expressions that may occur during intermediate computations.</p>
+
+<p>Successive GCD computations and divisions are used to accomplish this 
+task until all the basis elements are pairwise coprime. Moreover, 
+square-free factorization (which is the first step of many 
+factorization algorithms) is used to remove the repeated
+patterns from each input element. Differentiation, division and GCD 
+calculation operations are required to complete this pre-processing step. 
+Both factor refinement and square-free factorization often rely on plain 
+(quadratic) algorithms for multiplication but can be substantially 
+improved with asymptotically fast multiplication on
+sufficiently large input.</p>
+
+<p class="cell-bottom">In this work, we review the working principles and complexity estimates 
+of the factor refinement, in case of plain arithmetic, as well as 
+asymptotically fast arithmetic. Following this review process, we design, 
+analyze and implement parallel 
+adaptations of these factor refinement algorithms. We consider several 
+algorithm optimization techniques such as data locality analysis, 
+balancing subproblems, etc. to fully exploit modern multicore 
+architectures. The Cilk++ implementation of our parallel algorithm
+based on the augment refinement principle of Bach, Driscoll and 
+Shallit achieves linear speedup for input data of sufficiently large size.</p>
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Slides</td>		
+                  <td>
+<a class="content" href="downloads/slides-msc-thesis-ali-2011.pdf">PDF</a>
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Supervisor</td>		
+                  <td>
+<a class="content" href="http://www.csd.uwo.ca/~moreno/">Dr Marc Moreno Maza</a>
+                  <p class="right-column"> Western University (UWO), 
+Canada.
+                  </p>
+                  </td>
+               </tr>
+            </table>
+            <h3>BSc (MAR 2003 - MAR 2007)</h3>
+            <hr>
+            <table>
+               <tr>
+                  <td class="left-column">Thesis Title</td>		
+                  <td>
+<a class="content" href="downloads/a-flow-transparent-multicast-pre-reservation-IC-4-2009.pdf"> 
+A Flow Transparent Multicast Pre-reservation Modification of 
+RSVP for Providing Realtime Services in Wireless Mobile Networks
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Abstract</td>		
+                  <td>
+Resource reservation protocol (RSVP) is used to sufficiently reserve the 
+resources between fixed endpoints. To support it for host mobility, several 
+methods have been proposed in the literature to address the challenging 
+problems of minimizing the handoff resource reservation delays and wastage 
+of resources. Although, these methods minimize intra-subnet handoff 
+resource reservation delays with minimum wastage of resources; but for 
+inter-subnet handoffs, these methods need more resource reservation delays 
+and more wastage of resources. In this paper, we propose a flow 
+transparent multicast pre-reservation modification of RSVP to solve 
+these problems to make the handoffs completely opaque to the user. In 
+this method, a multicast group (MG) of cells is selected for each 
+boundary cell (BC), and the resources are pre-reserved in this group 
+only to the newly added path instead of whole path between source and 
+destination when the mobile node (MN) performs an inter-subnet handoff 
+towards that group. Simulation results demonstrate that the number of 
+cells in the MG and resource reservation delays for inter-subnet handoff 
+of the proposed method is always smaller than that of all other existing 
+methods and has tolerable call blocking probabilities.
+                  </td>
+               </tr>
+               <tr>
+                  <td class="left-column">Supervisor</td>		
+                  <td>
+<a class="content" href="http://cse.kuet.ac.bd/frmFacultyInfoDetails.aspx?qs=faculty,info,T0181">
+Dr Kazi Md Rokibul Alam</a>
+                  <p class="right-column"> Khulna University of Engineering & Technology
+(KUET), Bangladesh.
+                  </p>
+                  </td>
+               </tr>
+            </table>
+         </div>
+         <div class="footer"><script src="copyRight.js"></script></div>
+      </div>
+   </body>
+</html>
+
